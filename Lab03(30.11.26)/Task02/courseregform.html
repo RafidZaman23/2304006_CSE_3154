@@ -1,25 +1,183 @@
-<!DOCTYPE html>
- <html lang="en">
-    <head> 
-        <meta charset="UTF-8">
-        <meta name=""viewport" content="width=device-width", initial-scale="1.0">
-        <title> Course Registration Form </title>
-    </head>
-    
-    <body>
-        <center>
-            <p> "Heaven's Light is Our Guide"</p>
-            <p> RAJSHAHI UNIVERSITY OF ENGINEERING & TECHNOLOGY, BANGLADESH</p>
-            <p> <u> Course Registration/Course Adjustment Form </u></p>
-            <h3> Department of Electronics & Telecommunication Engineering</h3>
-        </center>
-        <br>
-        <p>
-            <label for="rollno"> Roll No: </label>
-            <input type="text" id="rollno" name="rollno">
-            <label for="regnoandsession">&emsp; Registration No with Session </label>
-            <input type="text" id="regnoandsession" name="regnoandsession"> /2023-2024. 
-        </p>
-    </body>
 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration Form</title>
+</head>
+
+<body>
+
+    <center>
+        <p>"Heaven's Light is Our Guide"</p>
+
+        <h3>RAJSHAHI UNIVERSITY OF ENGINEERING & TECHNOLOGY, BANGLADESH</h3>
+
+        <p><u>Course Registration/Course Adjustment Form</u></p>
+
+        <h3>Department of Electronics & Telecommunication Engineering</h3>
+        <br>
+    </center>
+
+    <p>
+        <label for="rollno">Roll No:</label>
+        <input type="number" id="rollno" name="rollno">
+        <br><br>
+
+        <label for="regno">Registration No with Session:</label>
+        <input type="number" id="regno" name="regno">
+        /2023-2024.
+        <br><br>
+
+        <label for="fullname">Name:</label>
+        <input type="text" id="fullname" name="fullname">
+        <br><br>
+
+        <label for="session">Academic Session with Semester:</label>
+        <input type="text" id="session" name="session" value="2023-2024 (3rd/ODD)">
+        <br><br>
+
+        <label for="pec">Previously Earned Credit:</label>
+        <input type="number" id="pec" name="pec">
+    </p>
+
+    <br>
+
+    <table border="1" width="100%" cellspacing="0">
+    <tr>
+        <td rowspan="1">Course No of Backlog Courses</td>
+        <td>&nbsp; &nbsp; &nbsp; &nbsp; </td> 
+    </tr>
+    
+</table>
+
+
+    <p> <b>Courses to be registered in this semester: </b></p>
+
+    <center>
+        <table border="1" width="85%">
+            <tr>
+                <th> Select </th>
+                <th>Course No.</th>
+                <th>Course Title</th>
+                <th>Credit</th>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>ETE 3111</td>
+                <td>Digital Communication</td>
+                <td align="center">3.00</td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>ETE 3112</td>
+                <td>Sessional Based on ETE 3111</td>
+                <td align="center">0.75</td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>ETE 3113</td>
+                <td>Microwave Engineering</td>
+                <td align="center">3.00</td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>ETE 3114</td>
+                <td>Sessional Based on ETE 3113</td>
+                <td align="center">0.75</td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>ETE 3115</td>
+                <td>Numerical Methods in Engineering</td>
+                <td align="center">3.00</td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>ETE 3116</td>
+                <td>Sessional Based on ETE 3115</td>
+                <td align="center">0.75</td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>ETE 3117</td>
+                <td>Control System</td>
+                <td align="center">3.00</td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>ETE 3118</td>
+                <td>Sessional Based on ETE 3117</td>
+                <td align="center">0.75</td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>EEE 3153</td>
+                <td>Power System</td>
+                <td align="center">3.00</td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>EEE 3154</td>
+                <td>Sessional Based on EEE 3153</td>
+                <td align="center">0.75</td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>CSE 3154</td>
+                <td>Web Programming</td>
+                <td align="center">1.50</td>
+            </tr>
+
+            <tr>
+                <td colspan="3" align="right">
+                    Total Credit of this Semester
+                </td>
+                <td align="center">20.25</td>
+            </tr>
+        </table>
+    </center>
+
+    <br>
+    
+    <p> Adviser's Comment (if any)</p>
+    <center>
+    <p> <textarea rows="4" cols="100"> </textarea></p>
+    </center>
+    
+    <br><br><br>
+    
+    <center>
+        <u>Signature of the Student</u>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+        <u>Signature of the Adviser</u>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+        <u>Signature of the Controller</u>
+    </center>
+
+    <br>
+
+    <p>
+    <label for="date">Date:</label>
+    <input type="date" id="date" name="date">
+    </p>
+
+    <p>Students are asked to cross out the irrelevant Terms.</p>
+
+</body>
 </html>
