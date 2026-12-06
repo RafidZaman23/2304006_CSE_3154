@@ -1,32 +1,228 @@
+
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width", initial-scale="1.0">
-        <title> Hall Registration Form </title>
-    </head>
-    <body>
-       <p> RUET Hall Registration </p>
-       <h2> Enter your Information:</h2>
-       <p> Name: <input type="text"> </p> 
-       <p> Age: <input type="number"></p>
-       <p> Roll: <input type="number"></p>
-       <p> Registration No: <input type="number"> </p>
-       <label for="dept">Department:</label>
-        <select id="dept" name="dept">
-        <option value="">-- Select --</option>
-        <optgroup label="Faculty of ECE">
-        <option value="ete" selected>ETE</option>
-        <option value="eee">EEE</option>
-        <option value="cse">CSE</option>
-        </optgroup>
-        <optgroup label="Faculty of ME">
-            <option value="cse">ME</option>
-        </optgroup>
-        </select> 
-       <p> Photo: <input type="file"></p>
-       <p> Preferred Hall: <input type="text"> </p>
-        
-    
-    </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RUET Hall Seat Allotment Application Form</title>
+</head>
+
+<body>
+
+    <h1>Rajshahi University of Engineering &amp; Technology (RUET)</h1>
+    <h2>Residential Hall Seat Allotment Application Form</h2>
+    <hr>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend><strong>Applicant Details</strong></legend>
+
+            Full Name:
+            <input type="text" id="fullName" name="fullName" required>
+            <br><br>
+
+            Roll Number:
+            <input type="text" id="roll" name="roll" pattern="\d{7}" maxlength="7" required>
+            <br><br>
+
+            Department:
+            <select id="dept" name="dept" required>
+                <option value="">-- Select Department --</option>
+                <option>ETE</option>
+                <option>CSE</option>
+                <option>MTE</option>
+                <option>EEE</option>
+                <option>ECE</option>
+                <option>ME</option>
+                <option>CE</option>
+                <option>IPE</option>
+                <option>Architecture</option>
+                <option>URP</option>
+                <option>BECM</option>
+            </select>
+            <br><br>
+
+            Date of Birth:
+            <input type="date" id="dob" name="dob" required>
+            <br><br>
+
+            Mobile Number:
+            <input type="tel" id="mobile" name="mobile" required>
+            <br><br>
+
+            Applicant Photo (JPG or PNG only):
+            <input type="file" id="photo" name="photo" accept=".jpg,.jpeg,.png">
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><strong>Permanent Address</strong></legend>
+
+            Division:
+            <select id="division" name="division" required>
+                <option value="">-- Select Division --</option>
+                <option>Dhaka</option>
+                <option>Rajshahi</option>
+                <option>Chattogram</option>
+                <option>Khulna</option>
+                <option>Mymensingh</option>
+                <option>Rangpur</option>
+                <option>Sylhet</option>
+                <option>Barishal</option>
+            </select>
+            <br><br>
+
+            Permanent Address (Max 250 characters):
+            <br>
+            <textarea id="address" name="address" maxlength="250" rows="3" cols="40" required></textarea>
+            <br><br>
+
+            Distance from RUET (in km):
+            <input type="number" id="distance" name="distance" min="0" step="0.1" required>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><strong>Academic Results</strong></legend>
+
+            <h3>Previous &amp; Current Academic Records</h3>
+
+            <table border="1" cellpadding="8">
+                <thead>
+                    <tr>
+                        <th>Examination</th>
+                        <th>Board/Institution</th>
+                        <th>Passing Year</th>
+                        <th>GPA/CGPA</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th>SSC</th>
+                        <td><input type="text" name="ssc_board"></td>
+                        <td><input type="text" name="ssc_year"></td>
+                        <td><input type="text" name="ssc_gpa"></td>
+                    </tr>
+
+                    <tr>
+                        <th>HSC</th>
+                        <td><input type="text" name="hsc_board"></td>
+                        <td><input type="text" name="hsc_year"></td>
+                        <td><input type="text" name="hsc_gpa"></td>
+                    </tr>
+
+                    <tr>
+                        <th>B.Sc. (so far)</th>
+                        <td><input type="text" name="bsc_board" value="RUET"></td>
+                        <td><input type="text" name="bsc_year"></td>
+                        <td><input type="text" name="bsc_gpa"></td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><strong>Hall Preference</strong></legend>
+
+            <strong>Preferred Hall:</strong>
+            <br><br>
+
+            <input type="radio" name="hall" value="selim" required>
+            Shahid Lt. Selim Hall
+            <br>
+
+            <input type="radio" name="hall" value="shahidul">
+            Shahid Shahidul Islam Hall
+            <br>
+
+            <input type="radio" name="hall" value="hamid">
+            Shahid Abdul Hamid Hall
+            <br>
+
+            <input type="radio" name="hall" value="zia">
+            Shahid President Ziaur Rahman Hall
+            <br>
+
+            <input type="radio" name="hall" value="tinshed">
+            Tin Shed Hall
+            <br>
+
+            <input type="radio" name="hall" value="malehall1">
+            Male Hall 1
+            <br>
+
+            <input type="radio" name="hall" value="malehall2">
+            Male Hall 2
+            <br>
+
+            <input type="radio" name="hall" value="femalehall">
+            Female Hall
+
+            <br><br>
+            <hr>
+
+            <strong>Facilities Needed:</strong>
+            <br><br>
+
+            <input type="checkbox" name="facilities" value="wifi">
+            High-Speed Wi-Fi &amp; LAN Connection
+            <br>
+
+            <input type="checkbox" name="facilities" value="meal">
+            Hall Dining Meal Plan
+            <br>
+
+            <input type="checkbox" name="facilities" value="reading">
+            Reading Room &amp; Study Desk
+            <br>
+
+            <input type="checkbox" name="facilities" value="prayer">
+            Prayer Room
+            <br>
+
+            <input type="checkbox" name="facilities" value="bicycle">
+            Bicycle Stand &amp; Locker
+
+            <br><br>
+            <hr>
+
+            Preferred Move-in Date:
+            <input type="date" id="moveIn" name="moveIn">
+            <br><br>
+
+            Reason for Applying (Minimum 20 characters):
+            <br>
+            <textarea id="reason" name="reason" minlength="20" rows="4" cols="50" required></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><strong>Declaration</strong></legend>
+
+            <input type="checkbox" name="declaration" required>
+            I hereby declare that all the information provided in this application is correct,
+            and I agree to abide by all rules and disciplinary policies of RUET Residential Halls.
+
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Submit Application</button>
+        &nbsp;&nbsp;
+        <button type="reset">Clear Form</button>
+
+    </form>
+
+</body>
 </html>
